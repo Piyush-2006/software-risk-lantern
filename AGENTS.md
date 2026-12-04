@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## DefectAI Frontend
+- Keep CSV parsing and session-scoped workspace state in shared browser-safe modules so uploaded data stays local and flows consistently across routes without implying persistence.

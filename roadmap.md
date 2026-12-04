@@ -1,4 +1,5 @@
+- [ ] Prioritize the core CSV upload, validation, prediction preview, and results flow.
 - [ ] Build shared DefectAI workspace shell, navigation, and dashboard at `/`.
-- [ ] Add dataset upload, CSV validation/preview, and clear demo-only prediction/explainability views.
+- [ ] Add clear demo-only prediction/explainability views.
 - [ ] Add evaluation, reports/downloads, and settings views without fabricated model scores.
 - [ ] Add focused tests and verify routes, interactions, mobile layout, and build status.
